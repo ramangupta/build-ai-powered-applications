@@ -1,0 +1,69 @@
+🧱 Step 1: Lock the Book Structure
+
+Here’s a proposed high-level structure.
+
+📘 Part 1 — AI Foundations for Developers
+
+What is AI (without hype)
+
+How LLMs actually work (high level)
+
+Tokens, embeddings, context windows
+
+APIs vs self-hosted models
+
+The AI engineering mindset
+
+📘 Part 2 — Working with LLM APIs
+
+First AI call (Node + Python)
+
+Prompt engineering (real techniques)
+
+Structured outputs (JSON mode)
+
+Function calling / tool usage
+
+Streaming responses
+
+📘 Part 3 — Building Real AI Features
+
+AI chat system
+
+AI code assistant
+
+AI document summarizer
+
+AI Q&A over PDFs
+
+Embeddings + vector database
+
+RAG architecture (step by step)
+
+📘 Part 4 — AI System Design
+
+Architecture patterns
+
+Rate limits & retries
+
+Cost optimization
+
+Caching
+
+Logging & observability
+
+Guardrails & safety
+
+📘 Part 5 — Shipping to Production
+
+Deploying AI apps
+
+Handling scale
+
+Monitoring hallucinations
+
+Testing AI systems
+
+Versioning prompts
+
+AI product thinking
