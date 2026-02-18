@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="book-cover.pdf" alt="Build AI-Powered Applications" width="400">
+  <img src="book-cover.png" alt="Build AI-Powered Applications" width="400">
 </p>
 
 # Build AI-Powered Applications
