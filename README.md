@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="book-cover.pdf" alt="Build AI-Powered Applications" width="400">
+</p>
+
 # Build AI-Powered Applications
 ## A Hands-On Guide for Developers
 
